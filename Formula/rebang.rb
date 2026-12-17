@@ -5,21 +5,21 @@
 class Rebang < Formula
   desc "今日热榜（rebang.today）官方命令行客户端"
   homepage "https://rebang.today"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.0/rebang_0.3.0_darwin_amd64.tar.gz"
-      sha256 "96a289c8ffa37b483137dad813d35ca16f8940019a5ef93d7276c752ce12b31c"
+      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.1/rebang_0.3.1_darwin_amd64.tar.gz"
+      sha256 "fbfde7bda7257246e97ff7b3f2101e54c9e18db13b3a05b275be02a5eba78b65"
 
       define_method(:install) do
         bin.install "rebang"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.0/rebang_0.3.0_darwin_arm64.tar.gz"
-      sha256 "e954a5046e21f2eea6f8e6bd4ea9e0ac5d2f41bb6d4fc427bb2f1d4f26d713cf"
+      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.1/rebang_0.3.1_darwin_arm64.tar.gz"
+      sha256 "b14a1f6defa0da659026a33fbfd09d4a9d060ae8d68a2209b20f4ef3bfbfd889"
 
       define_method(:install) do
         bin.install "rebang"
@@ -29,15 +29,15 @@ class Rebang < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.0/rebang_0.3.0_linux_amd64.tar.gz"
-      sha256 "42c988586d9dcd9d82621527f85d458ee67fa18b9746764e5546c0fdf1f42db6"
+      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.1/rebang_0.3.1_linux_amd64.tar.gz"
+      sha256 "c0e2003cd14001f84c96d5b821783cababae5066b7449661c657bc05616b0f3e"
       define_method(:install) do
         bin.install "rebang"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.0/rebang_0.3.0_linux_arm64.tar.gz"
-      sha256 "b5e658f8fbbd91bee1d57e6ab5214f040c6ab0ab7c0014a151e0cb5b0e147496"
+      url "https://github.com/rebang-today/rebang-cli/releases/download/v0.3.1/rebang_0.3.1_linux_arm64.tar.gz"
+      sha256 "75b7754debb8c86b243636d9672c016e9ddc1bad3462d525d9b07b8f4d183917"
       define_method(:install) do
         bin.install "rebang"
       end
